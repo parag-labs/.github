@@ -103,6 +103,7 @@ across languages to keep the logic honest.
 - **[durable-execution](https://github.com/parag-labs/durable-execution)** - durable execution - workflows written as ordinary code that survive crashes by replaying an append-only history, so a completed step never runs twice (temporal style)
 - **[FlowForge](https://github.com/parag-labs/flowforge)** - durable workflow execution engine that survives worker crashes, duplicate messages and retries; interchangeable workers in six languages
 - **[SteadyRate](https://github.com/parag-labs/steadyrate)** - five rate-limiting strategies (token bucket, leaky bucket, fixed + sliding windows) in six languages with cross-language conformance and an interactive visualizer
+- **[Atlas](https://github.com/parag-labs/atlas)** - multi-tenant shard placement, hot-shard detection and rebalance planning over a fixed hash-slot space, in six languages with cross-language conformance and a shard-map visualizer
 
 ### Graphics
 
