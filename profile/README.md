@@ -106,6 +106,7 @@ across languages to keep the logic honest.
 - **[Atlas](https://github.com/parag-labs/atlas)** - multi-tenant shard placement, hot-shard detection and rebalance planning over a fixed hash-slot space, in six languages with cross-language conformance and a shard-map visualizer
 - **[Helios](https://github.com/parag-labs/helios)** - real-time event analytics: deduplication and tumbling/sliding windowed aggregation in six languages with cross-language conformance and a live metrics wall
 - **[Nimbus](https://github.com/parag-labs/nimbus)** - a cloud control-plane reconciler: desired-vs-actual diffing into an ordered create/update/delete plan, plus a guarded resource lifecycle, in six languages with cross-language conformance and a live reconciler UI
+- **[Pulse](https://github.com/parag-labs/pulse)** - real-time collaboration primitives: per-channel message ordering with an out-of-order reorder buffer and per-user unread counters, in six languages with cross-language conformance and a Slack-style demo
 
 ### Graphics
 
